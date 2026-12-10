@@ -204,5 +204,4 @@ Camus/
 
 | Integrante | Rol |
 |---|---|
-| _Nombre_ | _Rol_ |
-| _Nombre_ | _Rol_ |
+| Ramírez Cerrito Alan |
