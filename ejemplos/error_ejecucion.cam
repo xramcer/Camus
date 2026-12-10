@@ -1,0 +1,6 @@
+// El código es válido, pero falla al ejecutarse: divisor llega a 0
+sea entero divisor = 3;
+ciclo i desde 1 hasta 5 {
+    divisor -= 1;
+    gritar("10 / " + divisor + " = " + (10 / divisor));
+}

@@ -1,0 +1,18 @@
+// Errores semánticos: la sintaxis es correcta, pero el programa no tiene sentido
+roca entero MAXIMO = 10;
+sea entero edad = "veinte";
+sea cadena nombre = 5 + 3;
+MAXIMO = 20;
+gritar(noExiste);
+sea entero edad = 3;
+acaso edad {
+    gritar("x");
+}
+accion doble(entero n) -> entero {
+    gritar(n);
+}
+sea entero r = doble(1, 2);
+sea logico flag = cierto + 1;
+rebelarse;
+devolver 5;
+gritar(10 / 0);

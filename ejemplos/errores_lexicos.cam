@@ -1,0 +1,7 @@
+// Errores léxicos: el analizador los marca con línea y columna
+sea entero 2cosas = 5;
+sea real pi = 3.;
+sea cadena s = "sin cerrar;
+sea entero x = 4 @ 2;
+sea cadena t = "escape \q inválido";
+/* este comentario nunca se cierra

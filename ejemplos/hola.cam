@@ -1,0 +1,15 @@
+// Primer programa en Camus
+sea cadena nombre = "Sísifo";
+sea entero edad = 30;
+roca real PI = 3.1416;
+
+gritar("Hola, " + nombre + "!");
+gritar("Edad: " + edad);
+
+acaso edad >= 18 {
+    gritar("Es mayor de edad");
+} contrario {
+    gritar("Es menor de edad");
+}
+
+gritar(PI * 2.0);

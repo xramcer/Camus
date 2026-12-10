@@ -1,0 +1,18 @@
+// Cadenas, escapes y conversiones
+sea cadena frase = "No hay destino que no se supere con desprecio";
+gritar(frase);
+gritar("Longitud: " + longitud(frase));
+gritar("Dijo \"absurdo\" y se fue.");
+gritar("Columna uno\tColumna dos");
+
+sea entero total = aEntero("40") + 2;
+gritar("La respuesta es " + total);
+
+sea logico esLarga = longitud(frase) > 30;
+gritar("¿Frase larga? " + esLarga);
+
+sea cadena resumen = "";
+resumen += "uno, ";
+resumen += "dos, ";
+resumen += "tres";
+gritar(resumen);

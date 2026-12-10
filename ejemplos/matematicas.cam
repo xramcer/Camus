@@ -1,0 +1,17 @@
+// Aritmética con enteros y reales
+sea real a = 7.5;
+sea entero b = 2;
+gritar(a * b);
+gritar(7 / 2);
+gritar(7.0 / 2);
+gritar(7 % 3);
+gritar(2 ** 10);
+gritar(2.0 ** 0.5);
+gritar(raiz(144));
+gritar(absoluto(-5));
+gritar(absoluto(-2.5));
+sea entero truncado = aEntero(3.99);
+gritar(truncado);
+sea real c = b;
+gritar(c);
+gritar(-2 ** 2);

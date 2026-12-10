@@ -1,0 +1,16 @@
+// Recursividad: factorial
+accion factorial(entero n) -> entero {
+    acaso n <= 1 {
+        devolver 1;
+    }
+    devolver n * factorial(n - 1);
+}
+
+ciclo i desde 0 hasta 10 {
+    gritar(i + "! = " + factorial(i));
+}
+
+// Cuenta regresiva con paso negativo
+ciclo j desde 5 hasta 1 paso -2 {
+    gritar("j = " + j);
+}

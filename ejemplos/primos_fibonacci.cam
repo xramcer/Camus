@@ -1,0 +1,43 @@
+// Acciones, ciclos y lógica
+accion esPrimo(entero n) -> logico {
+    acaso n < 2 {
+        devolver falso;
+    }
+    sea entero d = 2;
+    empujar d * d <= n {
+        acaso n % d == 0 {
+            devolver falso;
+        }
+        d += 1;
+    }
+    devolver cierto;
+}
+
+accion fibonacci(entero n) -> entero {
+    sea entero a = 0;
+    sea entero b = 1;
+    ciclo i desde 1 hasta n {
+        sea entero t = a + b;
+        a = b;
+        b = t;
+    }
+    devolver a;
+}
+
+accion presentar(cadena titulo) {
+    gritar("== " + titulo + " ==");
+}
+
+presentar("Primos hasta 30");
+sea cadena lista = "";
+ciclo n desde 2 hasta 30 {
+    acaso esPrimo(n) {
+        lista += n + " ";
+    }
+}
+gritar(lista);
+
+presentar("Fibonacci");
+gritar("fibonacci(20) = " + fibonacci(20));
+sea logico ambos = esPrimo(7) && !esPrimo(8);
+gritar("7 es primo y 8 no: " + ambos);

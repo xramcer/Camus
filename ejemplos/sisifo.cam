@@ -1,0 +1,34 @@
+/* Hay que imaginar a Sísifo feliz.
+   La roca cae una vez, y aun así sigue empujando. */
+roca entero CIMA = 10;
+sea entero posicion = 0;
+sea entero caidas = 0;
+
+accion empuja(entero fuerza) -> entero {
+    devolver fuerza * 2;
+}
+
+empujar posicion < CIMA {
+    posicion += empuja(1);
+
+    acaso posicion == 6 && caidas == 0 {
+        gritar("La roca cae desde la posición " + posicion);
+        caidas += 1;
+        posicion = 0;
+        persistir;
+    }
+
+    gritar("Posición: " + posicion);
+}
+gritar("Cima alcanzada tras " + caidas + " caída(s)");
+
+// Ciclo con contador: persistir salta una vuelta, rebelarse termina el ciclo
+ciclo i desde 1 hasta 10 {
+    acaso i % 2 == 0 {
+        persistir;
+    }
+    acaso i > 7 {
+        rebelarse;
+    }
+    gritar("impar: " + i);
+}

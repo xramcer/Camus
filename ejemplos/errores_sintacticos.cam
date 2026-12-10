@@ -1,0 +1,9 @@
+// Errores sintácticos
+sea entero a = 10
+sea entero b = 20;
+gritar(a + );
+sea = 5;
+ciclo i desde 1 { }
+gritar("fin");
+acaso a > b {
+    gritar("mayor");
