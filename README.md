@@ -202,6 +202,6 @@ Camus/
 
 ## Equipo
 
-| Integrante | Rol |
+| Integrante |
 |---|---|
 | Ramírez Cerrito Alan |
