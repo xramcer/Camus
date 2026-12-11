@@ -4,8 +4,6 @@ Camus es un lenguaje de programación en español con su propio editor y compila
 Se pueden escribir programas en el editor, analizarlos (léxico, sintáctico y semántico)
 y ejecutarlos. Si el código tiene errores, se muestran con línea y columna.
 
-> *«Hay que imaginar a Sísifo feliz.»* — Albert Camus
-
 - **Análisis léxico y sintáctico:** [PLY](https://www.dabeaz.com/ply/) (`lex` y `yacc`)
 - **Interfaz gráfica:** PyQt6, con la ventana diseñada en Qt Designer (`ide/interfaz.ui`)
 - **Lenguaje de implementación:** Python 3.10 o superior
@@ -18,7 +16,7 @@ y ejecutarlos. Si el código tiene errores, se muestran con línea y columna.
 ## Instalación
 
 ```bash
-git clone <URL-DEL-REPOSITORIO>
+git clone <https://github.com/xramcer/Camus.git>
 cd Camus
 
 # opcional, recomendado: entorno virtual
